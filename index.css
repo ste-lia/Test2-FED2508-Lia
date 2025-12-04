@@ -1,0 +1,33 @@
+
+* {
+	box-sizing: border-box;
+}
+
+button {
+	margin-left: 5px;
+}
+
+.task_lists {
+	list-style: none;
+}
+
+.task_list {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	border: 1px solid blue;
+
+}
+
+.complited {
+	text-decoration: line-through;
+	opacity: 60%;
+}
+
+@media screen and (max-width: 600px) {
+	.task_form {
+		width: 100%;
+	}
+	
+	
+}
