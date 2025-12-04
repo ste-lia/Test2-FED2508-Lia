@@ -36,4 +36,8 @@ function updateDOM() {
       removeButton.addEventListener('click', () => {
             deleteProduct(task)
       })
+
+      listItem.insertAdjacentElement('beforeend', removeButton);
+
+      taskList.insertAdjacentElement('beforeend', listItem)
 }
